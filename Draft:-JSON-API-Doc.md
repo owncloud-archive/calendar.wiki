@@ -83,6 +83,9 @@ Calendar:
   }
 }
 ```
+to change:
+
+* replace timezone block with a json representation of a [VTimeZone](http://www.kanzaki.com/docs/ical/vtimezone.html) block
 
 Objects:
 --------
