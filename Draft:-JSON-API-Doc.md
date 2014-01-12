@@ -86,7 +86,7 @@ Calendar:
 to change:
 
 * replace timezone block with a json representation of a [VTimeZone](http://www.kanzaki.com/docs/ical/vtimezone.html) block
-
+* keep or remove deleteAt property - to be discussed 
 Objects:
 --------
 to be added soon
