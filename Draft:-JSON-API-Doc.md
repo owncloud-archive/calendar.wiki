@@ -4,42 +4,42 @@ Interfaces:
 Calendar:
 ---------
 * INDEX: GET /index.php/apps/calendar/calendars
-* SHOW: GET /index.php/apps/calendar/calendars/<id>
+* SHOW: GET /index.php/apps/calendar/calendars/_id_
 * CREATE: POST /index.php/apps/calendar/calendars
-* UPDATE: PUT /index.php/apps/calendar/calendars/<id>
-* DELETE: DELETE /index.php/apps/calendar/calendars/<id>
+* UPDATE: PUT /index.php/apps/calendar/calendars/_id_
+* DELETE: DELETE /index.php/apps/calendar/calendars/_id_
 
-Replace <id> with a calendarURI like local-work.
+Replace _id_ with a calendarURI like local-work.
 
 Objects:
 --------
 ALL OBJECTS:
-* INDEX: GET /index.php/apps/calendar/calendars/<id>/objects
-* SHOW: GET /index.php/apps/calendar/calendars/<id>/objects/<uid>
-* CREATE: POST /index.php/apps/calendar/calendars/<id>/objects
-* UPDATE: PUT /index.php/apps/calendar/calendars/<id>/objects/<uid>
-* DELETE: DELETE /index.php/apps/calendar/calendars/<id>/objects/<uid>
+* INDEX: GET /index.php/apps/calendar/calendars/_id_/objects
+* SHOW: GET /index.php/apps/calendar/calendars/_id_/objects/_uid_
+* CREATE: POST /index.php/apps/calendar/calendars/_id_/objects
+* UPDATE: PUT /index.php/apps/calendar/calendars/_id_/objects/_uid_
+* DELETE: DELETE /index.php/apps/calendar/calendars/_id_/objects/_uid_
 
 EVENTS ONLY:
-* INDEX: GET /index.php/apps/calendar/calendars/<id>/events
-* SHOW: GET /index.php/apps/calendar/calendars/<id>/events/<uid>
-* CREATE: POST /index.php/apps/calendar/calendars/<id>/events
-* UPDATE: PUT /index.php/apps/calendar/calendars/<id>/events/<uid>
-* DELETE: DELETE /index.php/apps/calendar/calendars/<id>/events/<uid>
+* INDEX: GET /index.php/apps/calendar/calendars/_id_/events
+* SHOW: GET /index.php/apps/calendar/calendars/_id_/events/_uid_
+* CREATE: POST /index.php/apps/calendar/calendars/_id_/events
+* UPDATE: PUT /index.php/apps/calendar/calendars/_id_/events/_uid_
+* DELETE: DELETE /index.php/apps/calendar/calendars/_id_/events/_uid_
 
 JOURNALS ONLY:
-* INDEX: GET /index.php/apps/calendar/calendars/<id>/journals
-* SHOW: GET /index.php/apps/calendar/calendars/<id>/journals/<uid>
-* CREATE: POST /index.php/apps/calendar/calendars/<id>/journals
-* UPDATE: PUT /index.php/apps/calendar/calendars/<id>/journals/<uid>
-* DELETE: DELETE /index.php/apps/calendar/calendars/<id>/journals/<uid>
+* INDEX: GET /index.php/apps/calendar/calendars/_id_/journals
+* SHOW: GET /index.php/apps/calendar/calendars/_id_/journals/_uid_
+* CREATE: POST /index.php/apps/calendar/calendars/_id_/journals
+* UPDATE: PUT /index.php/apps/calendar/calendars/_id_/journals/_uid_
+* DELETE: DELETE /index.php/apps/calendar/calendars/_id_/journals/_uid_
 
 TODOS ONLY:
-* INDEX: GET /index.php/apps/calendar/calendars/<id>/todos
-* SHOW: GET /index.php/apps/calendar/calendars/<id>/todos/<uid>
-* CREATE: POST /index.php/apps/calendar/calendars/<id>/todos
-* UPDATE: PUT /index.php/apps/calendar/calendars/<id>/todos/<uid>
-* DELETE: DELETE /index.php/apps/calendar/calendars/<id>/todos/<uid>
+* INDEX: GET /index.php/apps/calendar/calendars/_id_/todos
+* SHOW: GET /index.php/apps/calendar/calendars/_id_/todos/_uid_
+* CREATE: POST /index.php/apps/calendar/calendars/_id_/todos
+* UPDATE: PUT /index.php/apps/calendar/calendars/_id_/todos/_uid_
+* DELETE: DELETE /index.php/apps/calendar/calendars/_id_/todos/_uid_
 
 Structure of data:
 ==================
