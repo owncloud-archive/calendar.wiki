@@ -83,4 +83,5 @@ to change:
 
 Objects:
 --------
-to be added soon
+The objects api uses raw jcal.
+Examples will be added soon.
