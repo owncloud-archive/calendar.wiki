@@ -51,7 +51,6 @@ Calendar:
   "color" : "#000000",
   "order" : 0,
   "enabled" : true,
-  "deleteAt" : null,
   "components" : {
     "vevent" : true,
     "vjournal" : false,
@@ -79,7 +78,6 @@ Calendar:
 to change:
 
 * replace timezone block with a json representation of a [VTimeZone](http://www.kanzaki.com/docs/ical/vtimezone.html) block
-* keep or remove deleteAt property - to be discussed 
 
 Objects:
 --------
