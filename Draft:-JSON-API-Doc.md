@@ -14,25 +14,25 @@ Replace _id_ with a calendarURI like `local::work`.
 Objects:
 --------
 EVENTS ONLY:
-* INDEX: GET /index.php/apps/calendar/v1/calendars/_id_/events
-* SHOW: GET /index.php/apps/calendar/v1/calendars/_id_/events/_uid_
-* CREATE: POST /index.php/apps/calendar/v1/calendars/_id_/events
-* UPDATE: PUT /index.php/apps/calendar/v1/calendars/_id_/events/_uid_
-* DELETE: DELETE /index.php/apps/calendar/v1/calendars/_id_/events/_uid_
+* INDEX: GET /index.php/apps/calendar/v1/calendars/`id`/events
+* SHOW: GET /index.php/apps/calendar/v1/calendars/`id`/events/`uid`
+* CREATE: POST /index.php/apps/calendar/v1/calendars/`id`/events
+* UPDATE: PUT /index.php/apps/calendar/v1/calendars/`id`/events/`uid`
+* DELETE: DELETE /index.php/apps/calendar/v1/calendars/`id`/events/`uid`
 
 JOURNALS ONLY:
-* INDEX: GET /index.php/apps/calendar/v1/calendars/_id_/journals
-* SHOW: GET /index.php/apps/calendar/v1/calendars/_id_/journals/_uid_
-* CREATE: POST /index.php/apps/calendar/v1/calendars/_id_/journals
-* UPDATE: PUT /index.php/apps/calendar/v1/calendars/_id_/journals/_uid_
-* DELETE: DELETE /index.php/apps/calendar/v1/calendars/_id_/journals/_uid_
+* INDEX: GET /index.php/apps/calendar/v1/calendars/`id`/journals
+* SHOW: GET /index.php/apps/calendar/v1/calendars/`id`/journals/`uid`
+* CREATE: POST /index.php/apps/calendar/v1/calendars/`id`/journals
+* UPDATE: PUT /index.php/apps/calendar/v1/calendars/`id`/journals/`uid`
+* DELETE: DELETE /index.php/apps/calendar/v1/calendars/`id`/journals/`uid`
 
 TODOS ONLY:
-* INDEX: GET /index.php/apps/calendar/v1/calendars/_id_/todos
-* SHOW: GET /index.php/apps/calendar/v1/calendars/_id_/todos/_uid_
-* CREATE: POST /index.php/apps/calendar/v1/calendars/_id_/todos
-* UPDATE: PUT /index.php/apps/calendar/v1/calendars/_id_/todos/_uid_
-* DELETE: DELETE /index.php/apps/calendar/v1/calendars/_id_/todos/_uid_
+* INDEX: GET /index.php/apps/calendar/v1/calendars/`id`/todos
+* SHOW: GET /index.php/apps/calendar/v1/calendars/`id`/todos/`uid`
+* CREATE: POST /index.php/apps/calendar/v1/calendars/`id`/todos
+* UPDATE: PUT /index.php/apps/calendar/v1/calendars/`id`/todos/`uid`
+* DELETE: DELETE /index.php/apps/calendar/v1/calendars/`id`/todos/`uid`
 
 Structure of data:
 ==================
