@@ -64,11 +64,7 @@ Calendar:
     "vjournal" : false,
     "vtodo" : true
   },
-  "timezone" : {
-    "stdOffset" : 3600,
-    "dstOffset" : 7200,
-    "name" : "Europe/Berlin"
-  },
+  "timezone" : "Europe/Berlin",
   "user" : {
     "userid" : "developer42",
     "displayname" : "developer42"
