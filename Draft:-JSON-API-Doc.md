@@ -4,10 +4,10 @@ Interfaces:
 Calendar:
 ---------
 * INDEX: GET /index.php/apps/calendar/v1/calendars
-* SHOW: GET /index.php/apps/calendar/v1/calendars/_id_
+* SHOW: GET /index.php/apps/calendar/v1/calendars/`id`
 * CREATE: POST /index.php/apps/calendar/v1/calendars
-* UPDATE: PUT /index.php/apps/calendar/v1/calendars/_id_
-* DELETE: DELETE /index.php/apps/calendar/v1/calendars/_id_
+* UPDATE: PUT /index.php/apps/calendar/v1/calendars/`id`
+* DELETE: DELETE /index.php/apps/calendar/v1/calendars/`id`
 
 Replace _id_ with a calendarURI like `local::work`.
 
