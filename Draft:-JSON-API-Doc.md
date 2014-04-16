@@ -13,6 +13,13 @@ Replace _id_ with a calendarURI like `local::work`.
 
 Objects:
 --------
+ALL OBJECTS ONLY:
+* INDEX: GET /index.php/apps/calendar/v1/calendars/`id`/objects
+* SHOW: GET /index.php/apps/calendar/v1/calendars/`id`/objects/`uid`
+* CREATE: POST /index.php/apps/calendar/v1/calendars/`id`/objects
+* UPDATE: PUT /index.php/apps/calendar/v1/calendars/`id`/objects/`uid`
+* DELETE: DELETE /index.php/apps/calendar/v1/calendars/`id`/objects/`uid`
+
 EVENTS ONLY:
 * INDEX: GET /index.php/apps/calendar/v1/calendars/`id`/events
 * SHOW: GET /index.php/apps/calendar/v1/calendars/`id`/events/`uid`
