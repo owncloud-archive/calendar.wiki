@@ -1,4 +1,4 @@
-The json timezone api provides you with information olsen timezones.
+The json timezone api provides you with information about olsen timezones.
 
 Calls:
 - Get all timezones: ```GET /v1/timezones``` (possible, but takes a lot of time)
