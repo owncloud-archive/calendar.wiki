@@ -8,7 +8,7 @@ Calls:
 Creating, modifying or deleting timezones is not supported!
 
 Structure of data:
-```json```
+```json
 [ "vcalendar",
   [  ],
   [ [ "vtimezone",
