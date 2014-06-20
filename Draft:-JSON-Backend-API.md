@@ -7,7 +7,7 @@ Calls:
 - Get default backend ```GET /v1/backends-default```
 
 Structure of data:
-```json```
+```json
 [
 	{
 		"backend" : "local",
