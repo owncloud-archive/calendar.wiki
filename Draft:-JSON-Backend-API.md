@@ -10,7 +10,7 @@ Structure of data:
 ```json
 [
 	{
-		"backend" : "local",
+		"backend" : "org.ownCloud.local",
 		"enabled" : true,
 		"actions" : {
 			"calendar" : {
@@ -32,10 +32,13 @@ Structure of data:
 				"l10n" : "this ownCloud",
 				"prefix" : ""
 			}
+		],
+		"subscriptions" : [
+			
 		]
 	},
 	{
-		"backend" : "contact",
+		"backend" : "org.ownCloud.contact",
 		"enabled" : true,
 		"actions" : {
 			"calendar" : {
@@ -53,6 +56,37 @@ Structure of data:
 		},
 		"prefixes" : [
 			
+		],
+		"subscriptions" : [
+			
+		]
+	},
+	{
+		"backend" : "org.ownCloud.webcal",
+		"enabled" : true,
+		"actions" : {
+			"calendar" : {
+				"create" : false,
+				"update" : false,
+				"delete" : false,
+				"merge" : false,
+				"move" : false
+			},
+			"object" : {
+				"create" : false,
+				"update" : false,
+				"delete" : false
+			}
+		},
+		"prefixes" : [
+			
+		],
+		"subscriptions" : [
+			{
+				"name" : "WebCal",
+				"l10n" : "WebCal",
+				"type" : "org.ownCloud.webcal"
+			}
 		]
 	}
 ]
