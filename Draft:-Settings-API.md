@@ -13,7 +13,7 @@ Get current view:
 ```GET /getView```
 
 Set a new view
-```GET /getView/{newView}```
+```GET /setView/{newView}```
 
 ```{newView}``` can be any non-empty string. We might add a better validation in the future.
 
