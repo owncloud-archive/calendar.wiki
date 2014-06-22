@@ -1,6 +1,3 @@
-Draft: JSON Settings API:
-========================
-
 :bangbang::bangbang: This is a draft! The api may be subject to change!! :bangbang::bangbang:
 
 There are three different config values that can be set:
