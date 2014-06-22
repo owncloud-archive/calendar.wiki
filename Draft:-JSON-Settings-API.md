@@ -230,7 +230,7 @@ There are three different config values that can be set:
 
 **Get current view**
 ----
-  Returns json data about a the view that was used most recently by current user.
+  Returns json data about the view that was used most recently by current user.
 
 * **URL**
 
@@ -283,7 +283,7 @@ There are three different config values that can be set:
 
 **Set current view**
 ----
-  Sets the that was used most recently by the user
+  Sets the view that was used most recently by the user
 
 * **URL**
 
