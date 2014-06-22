@@ -11,7 +11,7 @@ There are three different config values that can be set:
 
 * **URL**
 
-  /getFirstDay
+  /v1/firstDay
 
 * **Method:**
 
@@ -49,7 +49,7 @@ There are three different config values that can be set:
 
   ```javascript
     $.ajax({
-      url: "/getFirstDay",
+      url: "/v1/firstDay",
       dataType: "json",
       type : "GET",
       success : function(r) {
@@ -64,11 +64,11 @@ There are three different config values that can be set:
 
 * **URL**
 
-  /setFirstDay/{newFirstDay}
+  /v1/firstDay/{newFirstDay}
 
 * **Method:**
 
-  `GET`
+  `POST`
   
 *  **URL Params**
 
@@ -109,9 +109,9 @@ There are three different config values that can be set:
 
   ```javascript
     $.ajax({
-      url: "/setFirstDay/su",
+      url: "/v1/firstDay/su",
       dataType: "json",
-      type : "GET",
+      type : "POST",
       success : function(r) {
         console.log(r);
       }
@@ -124,7 +124,7 @@ There are three different config values that can be set:
 
 * **URL**
 
-  /getTimeFormat
+  /v1/timeFormat
 
 * **Method:**
 
@@ -161,7 +161,7 @@ There are three different config values that can be set:
 
   ```javascript
     $.ajax({
-      url: "/getTimeFormat",
+      url: "/v1/timeFormat",
       dataType: "json",
       type : "GET",
       success : function(r) {
@@ -176,11 +176,11 @@ There are three different config values that can be set:
 
 * **URL**
 
-  /setTimeFormat/{newTimeFormat}
+  /v1/timeFormat/{newTimeFormat}
 
 * **Method:**
 
-  `GET`
+  `POST`
   
 *  **URL Params**
 
@@ -219,9 +219,9 @@ There are three different config values that can be set:
 
   ```javascript
     $.ajax({
-      url: "/setTimeFormat/ampm",
+      url: "/v1/timeFormat/ampm",
       dataType: "json",
-      type : "GET",
+      type : "POST",
       success : function(r) {
         console.log(r);
       }
@@ -234,7 +234,7 @@ There are three different config values that can be set:
 
 * **URL**
 
-  /getView
+  /v1/view
 
 * **Method:**
 
@@ -272,7 +272,7 @@ There are three different config values that can be set:
 
   ```javascript
     $.ajax({
-      url: "/getView",
+      url: "/v1/view",
       dataType: "json",
       type : "GET",
       success : function(r) {
@@ -287,11 +287,11 @@ There are three different config values that can be set:
 
 * **URL**
 
-  /setView/{newView}
+  /v1/view/{newView}
 
 * **Method:**
 
-  `GET`
+  `POST`
   
 *  **URL Params**
 
@@ -332,9 +332,9 @@ There are three different config values that can be set:
 
   ```javascript
     $.ajax({
-      url: "/setView/month",
+      url: "/v1/view/month",
       dataType: "json",
-      type : "GET",
+      type : "POST",
       success : function(r) {
         console.log(r);
       }
