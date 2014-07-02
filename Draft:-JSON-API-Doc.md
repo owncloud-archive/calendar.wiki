@@ -80,12 +80,12 @@ Calendar (outdated):
 }
 ```
 
-Objects:
+Objects (outdated):
 --------
 The objects api uses raw jcal.
 Examples will be added soon.
 
-Simple example (outdated):
+Simple example:
 ```json
 [ "vcalendar",
   [ [ "version",
