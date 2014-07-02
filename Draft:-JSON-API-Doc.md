@@ -43,7 +43,7 @@ TODOS ONLY:
 
 Structure of data:
 ==================
-Calendar:
+Calendar (outdated):
 --------
 ```json
 {
@@ -85,7 +85,7 @@ Objects:
 The objects api uses raw jcal.
 Examples will be added soon.
 
-Simple example:
+Simple example (outdated):
 ```json
 [ "vcalendar",
   [ [ "version",
