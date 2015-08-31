@@ -12,7 +12,7 @@ Server-side
 | Port CalDAV    | Port caldav implementation, add description support, preferably using public API | ~2-5 hours
 | Port Migration | Existing calendar-tables __didn't__ change structure, so the existing migrate.php is still working. We should consider adding Subscription-information to migration as well | < 2 hours
 | Upgrade Script | Clean-up what's broken in existing installations  | < 2 hours
-| WebCal Backend |  | < 2 hours
+| WebCal Backend |  | < 2 hours | @georgehrke | :white_check_mark:
 | Contacts Backend | [See current implementation](https://github.com/owncloud/contacts/blob/0be96b6f7c9e704a5984e953a85b1b604ab96bd7/lib/contact.php#L807)  | 0.5 hours | @DeepDiver1975 | :white_check_mark:
 | Write Public API | API Design needs discussion, should be similar to [Contacts API](https://github.com/owncloud/core/blob/master/lib/public/contacts.php)  | ~2-5 hours | 
 | Background Jobs | Make use of BackgroundJobs to update calendars and objects | ~2-5 hours
