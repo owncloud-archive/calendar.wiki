@@ -6,8 +6,8 @@ Server-side
 
 | Task           | Description                        | Time required | Assigned to   | Current Status |
 |----------------|------------------------------------|---------------|---------------|----------------|
-| Calendar Cache | Proper calendar cache with Watcher, Scanner and Updater | > 5 hours  | @georgehrke | in progress |  
-| Object Cache   | Proper object cache with Watcher, Scanner and Updater | > 5 hours  | @georgehrke | in progress |  
+| Calendar Cache | Proper calendar cache with Watcher, Scanner and Updater | > 5 hours  | @georgehrke | :white_check_mark: |  
+| Object Cache   | Proper object cache with Watcher, Scanner and Updater | > 5 hours  | @georgehrke | :white_check_mark: |  
 | Port Sharing   |  | ~2-5 hours
 | Port CalDAV    | Port caldav implementation, add description support, preferably using public API | ~2-5 hours
 | Port Migration | Existing calendar-tables __didn't__ change structure, so the existing migrate.php is still working. We should consider adding Subscription-information to migration as well | < 2 hours
