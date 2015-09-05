@@ -1,3 +1,5 @@
+# This list ain't maintained no more. <br> Checkout [calendar-rework issues](https://github.com/owncloud/calendar-rework/issues/) for the latest state
+
 This are the open tasks that we need to finish before the rework branch can be merged. If you want to help, just edit this issue, add yourself to a task and start coding! :smile: 
 See the pull request of the branch: https://github.com/owncloud/calendar/pull/521
 
